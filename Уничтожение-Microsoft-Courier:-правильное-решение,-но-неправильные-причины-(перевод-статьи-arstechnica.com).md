@@ -2,7 +2,9 @@
 
 CNET опубликовал подробный обзор злополучного проекта Courier компании Microsoft…
 
-[Ars Staff ](https://arstechnica.com/author/ars-staff/)– 3 ноября 2011 г., 3:00 | [104 ](https://arstechnica.com/information-technology/2011/11/killing-courier-the-right-decision-maybe-not-the-right-reasons/#comments)
+[Ars Staff ](https://arstechnica.com/author/ars-staff/)– 3 ноября 2011 г., 3:00 
+
+Оригинал статьи: [https://arstechnica.com/information-technology/2011/11/killing-courier-the-right-decision-maybe-not-the-right-reasons](https://arstechnica.com/information-technology/2011/11/killing-courier-the-right-decision-maybe-not-the-right-reasons/)
 
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/28c9fdbc-cf00-48bf-b755-ddecd8ad11c3" />
 
